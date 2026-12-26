@@ -1,686 +1,97 @@
-<!DOCTYPE html>
-
-<html lang="ko">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>월세 세액공제 &amp; 소득공제 환급액 판독기</title>
-<meta content="총급여 8,000만 원 이하·연 1,000만 원 한도(최대 170만 원 환급) 월세 세액공제 자격과 5년 경정청구 요건을 진단합니다." name="description"/>
-<link href="https://rent-tax-credit-checker.enjoy-onepage.com/" rel="canonical"/>
-<!-- OpenGraph -->
-<meta content="website" property="og:type"/>
-<meta content="월세 세액공제 &amp; 소득공제 환급액 판독기" property="og:title"/>
-<meta content="총급여 8,000만 원 이하·연 1,000만 원 한도(최대 170만 원 환급) 월세 세액공제 자격과 5년 경정청구 요건을 진단합니다." property="og:description"/>
-<meta content="https://rent-tax-credit-checker.enjoy-onepage.com/" property="og:url"/>
-<meta content="https://rent-tax-credit-checker.enjoy-onepage.com/og-image.png" property="og:image"/>
-<meta content="ko_KR" property="og:locale"/>
-<!-- Twitter Card -->
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="월세 세액공제 &amp; 소득공제 환급액 판독기" name="twitter:title"/>
-<meta content="총급여 8,000만 원 이하·연 1,000만 원 한도(최대 170만 원 환급) 월세 세액공제 자격과 5년 경정청구 요건을 진단합니다." name="twitter:description"/>
-<meta content="https://rent-tax-credit-checker.enjoy-onepage.com/og-image.png" name="twitter:image"/>
-<!-- Favicon & Icons -->
-<link href="./favicon.ico" rel="icon" type="image/x-icon"/>
-<link href="./favicon.ico" rel="apple-touch-icon"/>
-<!-- Tailwind & AdSense -->
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2228289204702106"></script>
-<!-- Layout Shield & CLS Defense -->
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>월세 공제 시나리오 · Enjoy OnePage</title>
+<meta name="description" content="한도를 따로 두지 않으려면 총 납부액을 입력하세요. 한도를 넘긴 월세는 계산에서 제외합니다.">
+<meta property="og:title" content="월세 공제 시나리오"><meta property="og:description" content="한도를 따로 두지 않으려면 총 납부액을 입력하세요. 한도를 넘긴 월세는 계산에서 제외합니다.">
+<link href="https://rent-tax-credit-checker.enjoy-onepage.com/" rel="canonical">
+<link href="./favicon.ico" rel="icon" type="image/x-icon">
+<link href="./favicon.ico" rel="apple-touch-icon">
+<meta property="og:url" content="https://rent-tax-credit-checker.enjoy-onepage.com/">
+<meta content="https://rent-tax-credit-checker.enjoy-onepage.com/og-image.png" property="og:image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "월세 공제 시나리오", "url": "https://rent-tax-credit-checker.enjoy-onepage.com/", "description": "한도를 따로 두지 않으려면 총 납부액을 입력하세요. 한도를 넘긴 월세는 계산에서 제외합니다.", "operatingSystem": "Web", "applicationCategory": "UtilitiesApplication", "inLanguage": "ko"}</script>
 <style>
-    html, body { max-width: 100%; overflow-x: hidden; }
-    .manual-ad-box { width: 100%; max-width: 960px; overflow: hidden; margin: 16px auto; }
-    .manual-ad-box ins { max-width: 100% !important; overflow: hidden !important; }
-  </style>
-<!-- Schema.org JSON-LD -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "2026 월세 세액공제 & 소득공제 환급액 판독기",
-  "url": "https://rent-tax-credit-checker.enjoy-onepage.com/",
-  "description": "2026년 세법 개정 반영: 총급여 8,000만 원 완화, 연 1,000만 원 한도(최대 170만 원 환급) 자격 판독 및 5년 경정청구 소급 환급 요건을 진단합니다.",
-  "applicationCategory": "UtilityApplication",
-  "operatingSystem": "All",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "KRW"
-  },
-  "mainEntity": {
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "2026년 월세 세액공제 소득 기준과 한도는 얼마인가요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "총급여 기준이 기존 7,000만 원에서 8,000만 원(종합소득 7,000만 원) 이하로 대폭 완화되었으며, 연간 공제 대상 월세 한도도 연 750만 원에서 연 1,000만 원(최대 170만 원 세금 환급)으로 인상되었습니다."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "집주인 동의를 꼭 받아야 하나요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "아닙니다. 세법상 임대인의 동의나 서명은 일절 필요 없습니다. 임대차계약서, 주민등록등본, 계좌이체 영수증만 회사 또는 홈택스에 제출하면 됩니다."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "이사한 후에 지난 월세도 돌려받을 수 있나요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "네, 국세기본법 제45조의2에 따라 지난 5년 이내에 지급한 월세에 대해 홈택스 '경정청구'를 통해 한꺼번에 소급 환급받을 수 있습니다."
-        }
-      }
-    ]
-  }
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#182f32;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}main,header,footer{width:min(1100px,92%);margin:auto}header,footer,.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}header{padding:20px 0;border-bottom:1px solid #d4dfda}header a{font-weight:850;text-decoration:none;color:#104c42;font-size:20px;letter-spacing:-.5px}header small{font-weight:700;color:#46645b}
+h1{font-size:clamp(29px,4vw,44px);line-height:1.2;letter-spacing:-.04em;margin:26px 0 8px}h2{font-size:19px;margin:0}p{margin:8px 0 20px}a{color:#145c50;text-underline-offset:4px}
+#workspace{display:grid;grid-template-columns:1.18fr 1fr;align-items:start;gap:20px;margin:20px 0}
+.sheet,.summary,.explain{padding:clamp(17px,2.7vw,32px);border-radius:22px;min-width:0}.sheet,.explain{background:white;border:1px solid #d5e1db}
+#fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;margin:20px 0}
+label{display:flex;flex-direction:column;justify-content:space-between;font-size:14px;font-weight:700;color:#35524c;gap:6px}input{border:1px solid #b1c6be;color:#183830;background:#fcfdfb;border-radius:10px;width:100%;padding:13px 10px;font:inherit;font-size:17px;min-width:0}
+button{border:1px solid #b9d0c8;background:white;color:#0a5748;cursor:pointer;font:inherit;font-size:14px;font-weight:700;border-radius:12px;min-height:44px;padding:10px 14px}button:hover{background:#eaf7ef}button:disabled{opacity:.6;cursor:default}button:focus-visible,input:focus,a:focus-visible{outline:3px solid #e89924;outline-offset:3px}button.primary{background:#126151;color:white;border-color:transparent;width:100%;font-size:16px}button.primary:hover{background:#094237}
+.summary{background:#103e39;color:white}.summary h2{font-size:15px;color:#cce6db}#amount{display:block;font-size:clamp(25px,3vw,36px);font-weight:780;letter-spacing:-.03em;color:#c8f8d2;margin:14px 0;font-variant-numeric:tabular-nums}.summary hr{border:0;border-top:1px solid #42726c;margin:18px 0}.summary button{background:transparent;color:white;border-color:#7ca49e}.summary button:hover{background:#215b51}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}#status{font-size:14px;margin:12px 0 0;color:#e8faf0}
+#note{font-size:14px;color:#49645f;margin:12px 0 0}.explain{margin-top:20px}.explain p:last-child{margin-bottom:0}.adbox{margin:44px auto;max-width:100%;text-align:center;overflow:hidden}.adbox>small{display:block;color:#65766e;font-size:11px;margin-bottom:4px}.adbox:has(ins[data-ad-status="unfilled"]){display:none}footer{font-size:14px;padding:24px 0 40px;border-top:1px solid #d4dfda}
+@media(max-width:780px){#workspace{grid-template-columns:1fr}#fields{gap:14px 10px}}@media(max-width:380px){#fields{grid-template-columns:1fr}}
+@media print{.adbox,button,#next-step-tools,footer{display:none!important}.summary,.summary h2,#amount,#status{background:white;color:#12332b}#workspace{display:block}input{padding:4px}}
+</style>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2228289204702106"></script>
+</head><body>
+<header><a href="https://enjoy-onepage.com/">Enjoy OnePage</a><small>직접 입력 계산기</small></header>
+<main data-mode="direct-v1"><h1>월세 공제 시나리오</h1><p>명세서나 견적서의 조건을 입력하고 두 가지 상황을 비교해 보세요.</p>
+<div id="workspace">
+<form class="sheet" autocomplete="off" novalidate>
+<div class="bar"><h2>계산 조건</h2><button type="button" id="example">예시 넣기</button></div>
+<div id="fields"><label>월세 (원)<input aria-label="월세 (원)" type="number" min="0" max="999999999999" step="1" required inputmode="decimal" id="v0"></label>
+<label>납부 개월 수<input aria-label="납부 개월 수" type="number" min="0" max="1000000" step="1" required inputmode="decimal" id="v1"></label>
+<label>적용할 연간 한도 (원)<input aria-label="적용할 연간 한도 (원)" type="number" min="0" max="999999999999" step="1" required inputmode="decimal" id="v2"></label>
+<label>직접 확인한 공제율 (%)<input aria-label="직접 확인한 공제율 (%)" type="number" min="0" max="100" step="any" required inputmode="decimal" id="v3"></label></div>
+<button class="primary" type="submit">계산하기</button>
+<div class="actions"><button type="button" id="reset">초기화</button></div>
+<p id="note">해당 없는 금액은 0을 입력하세요. 예시는 임의의 숫자입니다.</p></form>
+<section class="summary"><h2>가정한 공제액</h2><output id="amount" aria-live="polite">—</output>
+<span id="other"></span><hr><div id="dif"></div>
+<div class="actions"><button id="compare" disabled>비교 기준 설정</button><button id="copy" disabled>복사</button><button id="csv" disabled>CSV</button><button id="print" disabled>인쇄</button></div>
+<p id="status" role="status">직접 입력하거나 예시로 시작하세요.</p></section>
+</div>
+<section class="explain"><h2>계산 기준</h2><p>한도를 따로 두지 않으려면 총 납부액을 입력하세요. 한도를 넘긴 월세는 계산에서 제외합니다.</p><p>계산식 · 작은 값(월세 × 납부 개월 수,적용할 연간 한도) × 직접 확인한 공제율 ÷ 100</p></section>
+<div class="adbox"><small>광고</small><ins class="adsbygoogle" data-ad-client="ca-pub-2228289204702106" data-ad-format="horizontal" data-ad-slot="3824727725" data-full-width-responsive="true" style="display:block"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+<section class="explain"><h2>계산 예시</h2><p>월세 (원) 500000, 납부 개월 수 10, 적용할 연간 한도 (원) 4000000, 직접 확인한 공제율 (%) 10 → 가정한 공제액 400,000원</p><p>입력한 값으로만 계산하며 자격이나 법정 금액을 판정하지 않습니다. 적용 조건은 담당 기관이나 계약 상대방에게 확인하세요.</p></section>
+<div class="adbox"><small>광고</small><ins class="adsbygoogle" data-ad-client="ca-pub-2228289204702106" data-ad-format="auto" data-ad-slot="1186914926" data-full-width-responsive="true" style="display:block"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+<div id="next-step-tools" role="navigation" aria-label="이어서 쓰기 좋은 도구" style="box-sizing:border-box;display:block;position:relative;clear:both;flex:0 0 auto;grid-column:1/-1;align-self:center;width:min(92%,780px);max-width:100%;margin:36px auto 26px;padding:18px;border:1px solid #d4e5e1;border-radius:18px;background:#eff7f4;color:#123d38;text-align:left;font:600 15px/1.5 system-ui,sans-serif;letter-spacing:normal"><strong style="display:block;font:700 16px/1.45 system-ui,sans-serif;color:#143f37;margin-bottom:10px">이어서 쓰기 좋은 도구</strong><div style="display:flex;flex-wrap:wrap;gap:10px"><a href="https://doc-scanner.enjoy-onepage.com/" referrerpolicy="no-referrer" style="box-sizing:border-box;position:static;display:flex;flex:1 1 245px;align-items:center;justify-content:space-between;gap:10px;min-width:0;min-height:48px;background:#fff;padding:12px 14px;color:#0f5347;border-radius:12px;border:1px solid #c7ddd6;text-decoration:underline;text-underline-offset:4px;font:inherit;overflow-wrap:anywhere;white-space:normal">서류 사진 스캔하기<span aria-hidden="true">→</span></a><a href="https://ledger-web.enjoy-onepage.com/" referrerpolicy="no-referrer" style="box-sizing:border-box;position:static;display:flex;flex:1 1 245px;align-items:center;justify-content:space-between;gap:10px;min-width:0;min-height:48px;background:#fff;padding:12px 14px;color:#0f5347;border-radius:12px;border:1px solid #c7ddd6;text-decoration:underline;text-underline-offset:4px;font:inherit;overflow-wrap:anywhere;white-space:normal">한 달 지출 정리하기<span aria-hidden="true">→</span></a></div></div>
+<div class="adbox"><small>광고</small><ins class="adsbygoogle" data-ad-client="ca-pub-2228289204702106" data-ad-format="auto" data-ad-slot="3416334507" data-full-width-responsive="true" style="display:block"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+</main><footer><a href="/privacy.html">개인정보처리방침</a> <a href="/terms.html">이용약관</a></footer>
+<script>
+(()=>{
+'use strict';
+const $=s=>document.getElementById(s),en=false,form=document.querySelector('form'),fields=[...form.querySelectorAll('input')],demo=[500000,10,4000000,10];
+const msg=(a,b)=>en?a:b,locale=en?'en-US':'ko-KR';
+const format=x=>new Intl.NumberFormat(locale,{"maximumFractionDigits": 0}).format(x)+"\uc6d0";
+const actions=['compare','copy','csv','print'];
+let anchor=null,rows=[],value=null,example=false;
+const max=Math.max,min=Math.min,cdiv=(x,y)=>y>0?x/y:NaN;
+const loan=(amount,rate,months)=>months<=0?NaN:max(0,amount)*(rate===0?months:-Math.expm1(-months*Math.log1p(rate/1200))/(rate/1200));
+function clearResults(note){
+ rows=[];value=null;$('amount').textContent='—';$('other').textContent='';$('dif').textContent='';$('status').textContent=note;
+ actions.forEach(id=>$(id).disabled=true);
 }
-  </script>
-
-  <!-- Section 13: Mobile Typography & Button Shield Standard -->
-  <style id="mobile-hardening-shield">
-    /* 모바일 한글 단어 단위 줄바꿈 보장 & 버튼 텍스트 줄바꿈 방지 */
-    body, h1, h2, h3, h4, p, span, label {
-      word-break: keep-all;        /* 한글 단어가 중간에 잘리지 않게 단어 단위 줄바꿈 */
-      overflow-wrap: break-word;   /* 긴 영문 URL 화면 이탈 방지 */
-    }
-    button, [role="button"], a.btn {
-      white-space: nowrap;         /* 좁은 폭에서 버튼 글자가 2줄로 찌그러지는 것 방지 */
-      word-break: keep-all;
-    }
-    @media (max-width: 640px) {
-      input, select, textarea {
-        font-size: 16px !important; /* iOS 포커스 시 화면 강제 확대 방지 */
-      }
-      button, [role="button"], a.btn {
-        min-height: 42px;          /* WCAG 모바일 터치 타깃 확보 */
-      }
-    }
-  </style>
-
-<link rel="alternate" type="application/rss+xml" title="월세 세액공제 &amp; 소득공제 환급액 판독기" href="https://rent-tax-credit-checker.enjoy-onepage.com/rss.xml">
-<link rel="sitemap" type="application/xml" href="https://rent-tax-credit-checker.enjoy-onepage.com/sitemap.xml">
-<style>/* site styles: compiled Tailwind 3.4.17 for this page (replaces the CDN, 2026-09-30) */*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.sticky{position:sticky}.bottom-6{bottom:1.5rem}.left-1\/2{left:50%}.top-0{top:0}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-3{margin-top:.75rem;margin-bottom:.75rem}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}.mb-1{margin-bottom:.25rem}.mb-4{margin-bottom:1rem}.mt-1{margin-top:.25rem}.mt-12{margin-top:3rem}.mt-2{margin-top:.5rem}.mt-6{margin-top:1.5rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-8{height:2rem}.min-h-screen{min-height:100vh}.w-8{width:2rem}.w-full{width:100%}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.flex-grow{flex-grow:1}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.list-inside{list-style-position:inside}.list-disc{list-style-type:disc}.list-none{list-style-type:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-3\.5{gap:.875rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-3>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.75rem*var(--tw-space-x-reverse));margin-left:calc(.75rem*(1 - var(--tw-space-x-reverse)))}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.space-y-8>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem*var(--tw-space-y-reverse))}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-indigo-100{--tw-border-opacity:1;border-color:rgb(224 231 255/var(--tw-border-opacity,1))}.border-indigo-400\/30{border-color:rgba(129,140,248,.3)}.border-indigo-700\/40{border-color:rgba(67,56,202,.4)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-indigo-500\/30{background-color:rgba(99,102,241,.3)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-indigo-50{--tw-gradient-from:#eef2ff var(--tw-gradient-from-position);--tw-gradient-to:rgba(238,242,255,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-indigo-900{--tw-gradient-from:#312e81 var(--tw-gradient-from-position);--tw-gradient-to:rgba(49,46,129,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-blue-50{--tw-gradient-to:#eff6ff var(--tw-gradient-to-position)}.to-slate-900{--tw-gradient-to:#0f172a var(--tw-gradient-to-position)}.p-3{padding:.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:.5rem}.pb-3{padding-bottom:.75rem}.pb-4{padding-bottom:1rem}.pl-2{padding-left:.5rem}.pl-6{padding-left:1.5rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.font-sans{font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:.05em}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252/var(--tw-text-opacity,1))}.text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248/var(--tw-text-opacity,1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229/var(--tw-text-opacity,1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.opacity-0{opacity:0}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-md,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1)}.duration-150,.transition-opacity{transition-duration:.15s}.duration-300{transition-duration:.3s}.open\:bg-white[open]{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202/var(--tw-bg-opacity,1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.hover\:text-indigo-800:hover{--tw-text-opacity:1;color:rgb(55 48 163/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-emerald-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(16 185 129/var(--tw-ring-opacity,1))}.group[open] .group-open\:rotate-180{--tw-rotate:180deg;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width:640px){.sm\:flex-row{flex-direction:row}.sm\:justify-start{justify-content:flex-start}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:text-left{text-align:left}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:p-8{padding:2rem}}@media (min-width:1024px){.lg\:sticky{position:sticky}.lg\:top-20{top:5rem}.lg\:col-span-6{grid-column:span 6/span 6}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}}@media (prefers-color-scheme:dark){.dark\:border-indigo-800\/50{border-color:rgba(55,48,163,.5)}.dark\:border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.dark\:border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.dark\:bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.dark\:bg-slate-800\/60{background-color:rgba(30,41,59,.6)}.dark\:bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.dark\:from-indigo-950\/40{--tw-gradient-from:rgba(30,27,75,.4) var(--tw-gradient-from-position);--tw-gradient-to:rgba(30,27,75,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.dark\:to-blue-950\/40{--tw-gradient-to:rgba(23,37,84,.4) var(--tw-gradient-to-position)}.dark\:text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248/var(--tw-text-opacity,1))}.dark\:text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.dark\:text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.dark\:text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}}</style>
-<script id="math-guard">
-// Global Math & DOM Output Guard: prevents NaN / Infinity leaks to UI
-(function() {
-  const origToLocaleString = Number.prototype.toLocaleString;
-  Number.prototype.toLocaleString = function(locales, options) {
-    if (!Number.isFinite(this.valueOf())) return '0';
-    return origToLocaleString.call(this, locales, options);
-  };
-  const origToFixed = Number.prototype.toFixed;
-  Number.prototype.toFixed = function(digits) {
-    if (!Number.isFinite(this.valueOf())) return '0';
-    return origToFixed.call(this, digits);
-  };
+function calc(submit){
+ const invalid=fields.find(f=>!f.validity.valid||!Number.isFinite(f.valueAsNumber));
+ if(invalid){
+  clearResults(msg('Complete each field within its range. Enter zero where applicable.','각 항목을 범위에 맞게 입력하세요. 해당 없는 항목은 0을 입력하세요.'));
+  if(submit)invalid.reportValidity();
+  return;
+ }
+ const [a,b,c,d,e,f,g]=fields.map(n=>n.valueAsNumber);
+ const total=min(a*b,c)*d/100;
+ const second=a*b;
+ if(![total,second].every(n=>Number.isFinite(n)&&Math.abs(n)<1e13)){
+  clearResults(msg('Check the divisor and the size of the values.','나누는 값이 0인지, 금액이 너무 큰지 확인하세요.'));return
+ }
+ value=total;const other='총 납부액';
+ $('amount').textContent=format(total);$('other').textContent=other+' · '+format(second);
+ $('dif').textContent=anchor===null?msg('Keep this result to compare another scenario.','이 결과를 기준으로 저장한 뒤 입력값을 바꿔 보세요.'):msg('Baseline ','기준 ')+format(anchor)+msg(' · Change ',' · 차이 ')+format(total-anchor);
+ $('status').textContent=example?msg('Illustration only. Replace the sample values.','가상 예시입니다. 실제 조건으로 바꿔 주세요.'):msg('Based on your entries.','직접 입력한 값으로 계산했습니다.');
+ rows=fields.map(n=>[n.parentElement.firstChild.textContent,n.value]);
+ rows.push(['가정한 공제액',format(total)],[other,format(second)]);
+ if(anchor!==null)rows.push([msg('Baseline','비교 기준'),format(anchor)],[msg('Change','차이'),format(total-anchor)]);
+ actions.forEach(id=>$(id).disabled=false);
+}
+form.onsubmit=e=>{e.preventDefault();calc(true);if(value!==null&&innerWidth<=780)$('amount').scrollIntoView({block:'center'})};
+form.oninput=()=>{example=false;calc(false)};
+$('example').onclick=()=>{fields.forEach((f,i)=>f.value=demo[i]);example=true;anchor=null;calc(false)};
+$('reset').onclick=()=>{HTMLFormElement.prototype.reset.call(form);anchor=null;example=false;clearResults('직접 입력하거나 예시로 시작하세요.');fields[0].focus()};
+$('compare').onclick=()=>{anchor=value;calc(false)};
+$('print').onclick=()=>window.print();
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(document.title+'\n'+rows.map(r=>r.join(' · ')).join('\n'));$('status').textContent=msg('Copied','복사했습니다.')}catch{$('status').textContent=msg('Copy unavailable. Use CSV.','복사가 제한되었습니다. CSV를 이용하세요.')}};
+$('csv').onclick=()=>{const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));link.download='worksheet.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)};
 })();
-</script>
-<style id="ad-cls-shield">
-  .ad-bottom { min-height: 280px !important; }
-  .ad-bottom ins { min-height: 280px !important; }
-</style>
-<style id="global-quality-shield">
-  html, body {
-    max-width: 100%;
-    overflow-x: hidden;
-    word-break: keep-all;
-    overflow-wrap: break-word;
-  }
-  .ad-bottom, .ad-bottom ins {
-    min-height: 280px !important;
-    background: transparent !important;
-  }
-  :focus-visible {
-    outline: 2px solid #2563eb !important;
-    outline-offset: 2px !important;
-  }
-</style>
-<!-- KIRO:VALUES START -->
-<script type="application/json" id="kiro-values">{"app":"rent-tax-credit-checker","valid_until":"2026-12-31","soft_days":60,"hard_days":120,"grace_days":31,"status":"unverified","note":"이 페이지의 금액·비율은 2026년 기준","values":{}}</script>
-<script>/* Kiro value guard v1 (2026-11-01). Values come from #kiro-values, written by the home server's value watcher.
-   window.KIRO_V = values in force today (a scheduled "next" set applies from its date).
-   Elements carrying data-v (value or =expression) and data-f (format) are re-rendered from those values;
-   a notice appears when the values are stale. */
-(function (W, doc) {
-  var D, V = {}, today, NEXT = false;
-  function ymd(s) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s || ''); return m ? [+m[1], +m[2], +m[3]] : null; }
-  function num(a) { return a ? a[0] * 10000 + a[1] * 100 + a[2] : 0; }
-  function dayIndex(a) { return Math.floor(Date.UTC(a[0], a[1] - 1, a[2]) / 86400000); }
-  function own(o, k) { return Object.prototype.hasOwnProperty.call(o, k); }
-  try {
-    var el = doc.getElementById('kiro-values');
-    if (!el) return;
-    D = JSON.parse(el.textContent || '{}');
-    var d = new Date();
-    today = [d.getFullYear(), d.getMonth() + 1, d.getDate()];
-    var base = D.values || {}, k;
-    for (k in base) if (own(base, k)) V[k] = base[k];
-    if (D.next && D.next.values && ymd(D.next.from) && num(today) >= num(ymd(D.next.from))) {
-      for (k in D.next.values) if (own(D.next.values, k)) V[k] = D.next.values[k];
-      NEXT = true;
-    }
-    V._checked = D.checked || '';
-  } catch (e) { return; }
-  function lookup(p) {
-    var o = V, parts = String(p).split('/');
-    for (var i = 0; i < parts.length; i++) { if (o === null || typeof o !== 'object' || !own(o, parts[i])) return undefined; o = o[parts[i]]; }
-    return o;
-  }
-  function fix(x, n) {
-    var p = Math.pow(10, n), r = Math.floor(Math.abs(x) * p + 0.5), s = String(r);
-    if (n) { while (s.length <= n) s = '0' + s; s = s.slice(0, -n) + '.' + s.slice(-n); }
-    return (x < 0 && r ? '-' : '') + s;
-  }
-  function grp(s) {
-    var neg = s.charAt(0) === '-', t = neg ? s.slice(1) : s, parts = t.split('.');
-    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-    return (neg ? '-' : '') + parts.join('.');
-  }
-  function usd(x) {
-    var r = Math.floor(Math.abs(x) * 1000 + 0.5);
-    if (r % 1000 === 0) return '$' + grp(String(r / 1000));
-    var s = fix(x, 3);
-    if (s.slice(-1) === '0') s = s.slice(0, -1);
-    return '$' + grp(s);
-  }
-  function F(v, f) {
-    if (v === undefined || v === null || v === '') return null;
-    var a;
-    switch (f) {
-      case 'int': return grp(fix(+v, 0));
-      case 'won': return grp(fix(+v, 0)) + '원';
-      case 'pct0': return fix(+v, 0) + '%';
-      case 'pct1': return fix(+v, 1) + '%';
-      case 'pct2': return fix(+v, 2) + '%';
-      case 'pctx': a = fix(+v, 2); return (a.slice(-1) === '0' ? a.slice(0, -1) : a) + '%';
-      case 'num1': return grp(fix(+v, 1));
-      case 'num2': return grp(fix(+v, 2));
-      case 'usd': return usd(+v);
-      case 'usd2': return '$' + grp(fix(+v, 2));
-      case 'date': a = ymd(v); return a ? a[0] + '년 ' + a[1] + '월 ' + a[2] + '일' : null;
-      case 'ym': a = ymd(v); return a ? a[0] + '년 ' + a[1] + '월' : null;
-      case 'y': a = ymd(v); return a ? String(a[0]) : null;
-      case 'md': a = ymd(v); return a ? a[1] + '월 ' + a[2] + '일' : null;
-      default: return String(v);
-    }
-  }
-  var FN = {
-    round: function (x, n) { var p = Math.pow(10, n || 0); return Math.floor(Math.abs(x) * p + 0.5) / p * (x < 0 ? -1 : 1); },
-    floor: Math.floor, ceil: Math.ceil, min: Math.min, max: Math.max, abs: Math.abs
-  };
-  function ev(expr) {
-    expr = String(expr || '');
-    if (expr.charAt(0) !== '=') return lookup(expr);
-    var body = expr.slice(1);
-    if (!/^[\w\s.+\-*\/(),]*$/.test(body)) return undefined;
-    var js = body.replace(/[A-Za-z_]\w*/g, function (n) { return own(FN, n) ? 'F.' + n : 'L(' + JSON.stringify(n) + ')'; });
-    try { var r = Function('F', 'L', 'return (' + js + ');')(FN, lookup); return (typeof r === 'number' && isFinite(r)) ? r : undefined; }
-    catch (e) { return undefined; }
-  }
-  function render() {
-    var els = doc.querySelectorAll('[data-v]');
-    for (var i = 0; i < els.length; i++) {
-      var t = F(ev(els[i].getAttribute('data-v')), els[i].getAttribute('data-f') || 'raw');
-      if (t !== null && els[i].textContent !== t) els[i].textContent = t;
-    }
-  }
-  function notice() {
-    var level = 0, msg = '', t = dayIndex(today), vu = ymd(D.valid_until), ck = ymd(D.checked);
-    if (vu && num(today) > num(vu)) {
-      level = (t - dayIndex(vu) > (D.grace_days || 31)) ? 2 : 1;
-      msg = (D.note ? D.note + '입니다. ' : '') + '그 뒤 바뀐 기준은 아직 반영하지 못해 계산 결과가 다를 수 있어요.';
-    } else if (D.status === 'pending') {
-      level = 1;
-      msg = D.pending_note || '공식 기준이 바뀐 것으로 보여 새 값을 확인하고 있어요. 계산 결과가 다를 수 있어요.';
-    } else if (ck && D.status === 'ok') {
-      var age = t - dayIndex(ck);
-      if (age > (D.hard_days || 120)) level = 2; else if (age > (D.soft_days || 60)) level = 1;
-      if (level) msg = '이 페이지의 값은 ' + F(D.checked, 'date') + '에 공식 자료로 확인한 것이에요. 그 뒤 바뀌었을 수 있어요.';
-    }
-    W.KIRO_STALE = level;
-    if (!level) return;
-    if (level === 2) msg += ' 정확한 금액은 공식 기관에서 확인하세요.';
-    var box = doc.createElement('div');
-    box.id = 'kiro-fresh';
-    box.setAttribute('role', 'status');
-    box.style.cssText = 'box-sizing:border-box;width:calc(100% - 24px);max-width:1080px;margin:12px auto;padding:10px 14px;' +
-      'border:1px solid #f59e0b;border-radius:10px;background:#fffbeb;color:#78350f;font-size:14px;line-height:1.6;word-break:keep-all;text-align:left';
-    box.textContent = '\u26a0\ufe0f ' + msg;
-    var h = doc.querySelector('body > header') || doc.querySelector('header'), m = doc.querySelector('main');
-    if (h && h.parentNode) h.parentNode.insertBefore(box, h.nextSibling);
-    else if (m && m.parentNode) m.parentNode.insertBefore(box, m);
-    else doc.body.insertBefore(box, doc.body.firstChild);
-    if (level === 2 && D.hide) {
-      for (var i = 0; i < D.hide.length; i++) {
-        var hs = doc.querySelectorAll(D.hide[i]);
-        for (var j = 0; j < hs.length; j++) hs[j].style.display = 'none';
-      }
-    }
-  }
-  W.KIRO_V = V; W.KIRO_VALUES = D; W.KIRO_FMT = F; W.KIRO_EVAL = ev; W.KIRO_NEXT = NEXT;
-  function go() { try { render(); } catch (e) {} try { notice(); } catch (e2) {} }
-  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', go); else go();
-})(window, document);</script>
-<!-- KIRO:VALUES END -->
-</head>
-<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col font-sans">
-<header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
-<div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-<div class="flex items-center space-x-3">
-<span class="text-2xl">🏠</span>
-<div>
-<h1 class="text-lg font-bold text-slate-900 leading-tight">2026 월세 세액공제 vs 소득공제 실익 판별기</h1>
-<p class="text-xs text-slate-500">한도 1,000만 원 상향 반영 · 결정세액 소멸 방어 · 현금영수증 전환 1:1 비교</p>
-</div>
-</div>
-
-</div>
-</header>
-
-  <!-- Top Slim Ad Banner (50~60px) -->
-
-    <!-- Section 16-1: Featured Snippet 3-Second Instant Answer Box -->
-  <section class="max-w-4xl mx-auto px-4 pt-3 pb-2">
-    <div class="featured-snippet-box bg-gradient-to-br from-indigo-900 to-slate-900 text-white rounded-2xl p-5 sm:p-6 shadow-md border border-indigo-700/40 space-y-2.5">
-      <div class="flex items-center gap-2">
-        <span class="bg-indigo-500/30 text-indigo-300 text-xs font-extrabold px-3 py-1 rounded-full border border-indigo-400/30">
-          ⚡ 2026 월세 세액공제 vs 소득공제 핵심 요약
-        </span>
-        <span class="text-xs text-slate-400 font-medium">조세특례제한법 제95조의2 개정 세법 기준</span>
-      </div>
-      <h3 class="text-base sm:text-lg font-black leading-snug text-white">
-        총급여 8천만 원 이하 최대 17% 세액공제, 연 최대 170만 원 13월의 월급 환급
-      </h3>
-      <ul class="space-y-1 text-xs text-slate-200 leading-relaxed list-disc list-inside">
-        <li><strong>법정 공제율 & 한도:</strong> 총급여 5,500만 원 이하 17%, 7,000만 원 이하 15%, 8,000만 원 이하 15% 적용 (연간 한도 1,000만 원).</li>
-        <li><strong>소득공제 vs 세액공제 자동 비교:</strong> 산출세액 부족 시 현금영수증 소득공제가 더 유리한 특수 구간을 알고리즘으로 자동 판별.</li>
-        <li><strong>집주인 동의 무관 & 보안:</strong> 임대인 동의 없이 임대차계약서와 계좌이체 내역만으로 신청 가능 (100% 로컬 연산).</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Section 16-2: Visual 3-Step HowTo & KBD Keyboard Standard -->
-  <section class="max-w-4xl mx-auto px-4 py-2.5">
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
-      <div class="step-card bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex items-start gap-3">
-        <div class="step-badge w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center font-black text-sm shrink-0">01</div>
-        <div>
-          <h4 class="font-bold text-sm text-slate-900 dark:text-white">총급여 & 월세 납부 정보 입력</h4>
-          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">근로자 세전 연봉(총급여액), 매월 실제 지급하는 월세액, 지급 개월 수와 무주택·전입신고 여부를 체크합니다.</p>
-        </div>
-      </div>
-      <div class="step-card bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex items-start gap-3">
-        <div class="step-badge w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center font-black text-sm shrink-0">02</div>
-        <div>
-          <h4 class="font-bold text-sm text-slate-900 dark:text-white"><kbd class="px-1.5 py-0.5 text-[10px] font-semibold text-slate-800 bg-slate-100 border border-slate-300 rounded">[✨세액공제 vs 소득공제 실익 분석]</kbd> 클릭</h4>
-          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1"><kbd class="px-1.5 py-0.5 text-[10px] font-semibold text-slate-800 bg-slate-100 border border-slate-300 rounded">[✨세액공제 vs 소득공제 실익 분석]</kbd> 버튼을 누르면 세액공제 환급 예상액과 현금영수증 소득공제 환급액이 1:1로 즉시 대조됩니다.</p>
-        </div>
-      </div>
-      <div class="step-card bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex items-start gap-3">
-        <div class="step-badge w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center font-black text-sm shrink-0">03</div>
-        <div>
-          <h4 class="font-bold text-sm text-slate-900 dark:text-white">절세 실익 판정표 확인 & 복사</h4>
-          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">결과 카드의 <strong>최종 유리한 공제 방식</strong>과 환급액을 확인한 뒤, <kbd class="px-1.5 py-0.5 text-[10px] font-semibold text-slate-800 bg-slate-100 border border-slate-300 rounded">[📋결과 전체 복사하기]</kbd>로 연말정산 서류 준비용 메모를 보관합니다.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="manual-ad-box text-center my-3" style="min-height: 60px;">
-    <ins class="adsbygoogle"
-         style="display:block"
-         data-ad-client="ca-pub-2228289204702106"
-         data-ad-slot="3824727725"
-         data-ad-format="horizontal"
-         data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </div>
-
-
-<main class="max-w-7xl mx-auto px-4 py-6 flex-grow">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<!-- Left Column: Input Form (6 cols) -->
-<section class="lg:col-span-6 bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-5">
-<div class="border-b border-slate-100 pb-3">
-<h2 class="text-base font-bold text-slate-800 flex items-center gap-2">
-<span>⚙️</span> 근로자 소득 및 월세 지급 내역 입력
-          </h2>
-<p class="text-xs text-slate-500 mt-1">2026년 조세특례제한법 제95조의2 및 제126조의2 기준이 적용됩니다.</p>
-</div>
-<div>
-<label class="block text-sm font-semibold text-slate-700 mb-1" for="total-salary">근로자 총급여액 (세전 연봉, 원)</label>
-<input class="w-full px-3 py-2.5 border border-slate-300 rounded-xl text-base font-medium focus:ring-2 focus:ring-emerald-500 focus:outline-none" id="total-salary" type="text" value="52,000,000"/>
-<p class="text-xs text-slate-500 mt-1">8,000만 원 이하 시 세액공제 대상 (5,500만 이하 17%, 초과~8,000만 15%)</p>
-</div>
-<div class="grid grid-cols-2 gap-4">
-<div>
-<label class="block text-xs text-slate-600 mb-1" for="monthly-rent">매월 실제 지급 월세액 (원)</label>
-<input class="w-full px-3 py-2 border border-slate-300 rounded-lg text-base focus:outline-none" id="monthly-rent" type="text" value="800,000"/>
-</div>
-<div>
-<label class="block text-xs text-slate-600 mb-1" for="rent-months">지급 개월 수</label>
-<select class="w-full px-2.5 py-2 border border-slate-300 rounded-lg text-base focus:outline-none" id="rent-months">
-<option selected="" value="12">12개월 (1년)</option>
-<option value="6">6개월</option>
-<option value="3">3개월</option>
-</select>
-</div>
-</div>
-<div>
-<label class="block text-sm font-semibold text-slate-700 mb-1" for="estimated-tax">공제 전 산출 결정세액 (원, 미입력 시 자동 추정)</label>
-<input class="w-full px-3 py-2.5 border border-slate-300 rounded-xl text-base font-medium focus:ring-2 focus:ring-emerald-500 focus:outline-none" id="estimated-tax" type="text" value="1,100,000"/>
-<p class="text-xs text-amber-600 mt-1">⚠️ 중요: 세액공제는 결정세액 한도 내에서만 차감되며 초과분은 환급되지 않고 소멸합니다.</p>
-</div>
-<div class="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-2 text-xs text-slate-700">
-<span class="font-bold text-slate-800">주택 요건 확인</span>
-<label class="flex items-center gap-2">
-<input checked="" class="rounded text-emerald-600 focus:ring-emerald-500" id="check-house" type="checkbox"/>
-            국민주택규모(85㎡ 이하) 또는 기준시가 4억 원 이하 주택
-          </label>
-<label class="flex items-center gap-2">
-<input checked="" class="rounded text-emerald-600 focus:ring-emerald-500" id="check-movein" type="checkbox"/>
-            임대차계약서 주소지로 주민등록 전입신고 완료
-          </label>
-</div>
-<div class="flex items-center gap-3 pt-2">
-<button class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-4 rounded-xl shadow transition duration-150 flex items-center justify-center gap-2 text-base" id="calc-btn">
-<span>✨</span> 세액공제 vs 소득공제 실익 분석
-          </button>
-<button class="px-4 py-3.5 border border-slate-300 hover:bg-slate-100 text-slate-600 font-semibold rounded-xl transition text-base" id="reset-btn">
-            초기화
-          </button>
-</div>
-</section>
-<!-- Right Column: Result Receipt (6 cols, Sticky) -->
-<section class="lg:col-span-6 lg:sticky lg:top-20 space-y-4">
-<div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200" id="result-box">
-<div class="border-b border-dashed border-slate-300 pb-4 mb-4 text-center">
-<span class="inline-block px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-bold rounded-full mb-1">
-              ✓ 최종 추천 의사결정
-            </span>
-<h3 class="text-lg font-black text-slate-900" id="recommend-title">세액공제(경로 A) 선택이 유리</h3>
-<p class="text-3xl font-black text-emerald-600 mt-2" id="best-refund-display">1,100,000원</p>
-<p class="text-xs text-slate-500 mt-1" id="benefit-diff-text">현금영수증 소득공제 대비 624,800원 추가 환급</p>
-</div>
-<div class="space-y-3 text-sm">
-<div class="p-3 bg-slate-50 rounded-xl space-y-1.5 text-xs">
-<span class="font-bold text-slate-800">[경로 A] 월세 세액공제</span>
-<div class="flex justify-between text-slate-600">
-<span>연간 월세 총액 (한도 1,000만 원)</span>
-<span class="font-semibold text-slate-900" id="annual-rent-text">9,600,000원</span>
-</div>
-<div class="flex justify-between text-slate-600">
-<span>명목 세액공제액 (17% 적용)</span>
-<span class="font-semibold text-slate-900" id="nominal-tax-credit">1,632,000원</span>
-</div>
-<div class="flex justify-between text-rose-600 font-bold">
-<span>결정세액 부족으로 소멸/증발액</span>
-<span id="wasted-credit-text">-532,000원 소멸</span>
-</div>
-<div class="flex justify-between text-emerald-700 font-bold pt-1 border-t border-slate-200">
-<span>실제 통장 환급액</span>
-<span id="real-tax-credit">1,100,000원</span>
-</div>
-</div>
-<div class="p-3 bg-slate-50 rounded-xl space-y-1.5 text-xs">
-<span class="font-bold text-slate-800">[경로 B] 주택임차료 현금영수증 소득공제</span><p style="font-size:11px;color:#64748b;margin-top:6px">※ 경로 B는 다른 카드·현금영수증 사용액이 이미 총급여의 25%를 넘었고 소득공제 한도(총급여 7천만 원 이하 300만 원, 초과 250만 원)가 남아 있다고 가정한 값입니다. <a href="/rent-cash-receipt-vs-credit.html" style="text-decoration:underline">자세히</a></p>
-<div class="flex justify-between text-slate-600">
-<span>소득공제 인정액 (월세의 30%)</span>
-<span class="font-semibold text-slate-900" id="income-deduct-amount">2,880,000원</span>
-</div>
-<div class="flex justify-between text-slate-600">
-<span>한계세율 (15% + 지방세 10%)</span>
-<span class="font-semibold text-slate-900">16.5%</span>
-</div>
-<div class="flex justify-between text-slate-900 font-bold pt-1 border-t border-slate-200">
-<span>실질 소득공제 절세액</span>
-<span id="real-income-deduct">475,200원</span>
-</div>
-</div>
-</div>
-<div class="mt-6 pt-4 border-t border-slate-100">
-<button class="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 text-sm shadow" id="copy-btn">
-<span>📋</span> 결과 전체 복사하기
-            </button>
-</div>
-</div>
-</section>
-</div>
-<!-- ADSENSE START: mid -->
-<div class="ad-box ad-mid" style="max-width:1080px;margin:16px auto;padding:0 14px;text-align:center;">
-  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2228289204702106" data-ad-slot="1186914926" data-ad-format="auto" data-full-width-responsive="true"></ins>
-  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- ADSENSE END: mid -->
-
-<!-- FAQ Section -->
-<section class="mt-12 bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200">
-<h2 class="text-xl font-bold text-slate-900 mb-4">2026 월세 세액공제 핵심 FAQ</h2>
-<div class="space-y-3">
-<details class="group border border-slate-200 rounded-xl p-4 bg-slate-50 open:bg-white transition">
-<summary class="font-semibold text-slate-800 cursor-pointer list-none flex justify-between items-center">
-<span>Q1. 세액공제와 소득공제는 중복 적용이 되나요?</span>
-<span class="text-slate-400 group-open:rotate-180 transition">▼</span>
-</summary>
-<p class="text-sm text-slate-600 mt-2 leading-relaxed">
-            중복 적용은 불가하며 둘 중 하나를 선택해야 합니다. 일반적으로 세액공제가 훨씬 유리하지만, 총급여가 8,000만 원을 초과하거나 결정세액이 0원인 경우에는 현금영수증 소득공제로 넘겨야 혜택을 챙길 수 있습니다.
-          </p>
-</details>
-</div>
-</section>
-</main>
-
-<div class="fixed bottom-6 left-1/2 transform -translate-x-1/2 bg-slate-900 text-white text-sm px-5 py-2.5 rounded-full shadow-lg transition-opacity duration-300 opacity-0 pointer-events-none z-50" id="toast">
-    결과가 클립보드에 복사되었습니다.
-  </div>
-<!-- E-E-A-T In-Depth Guidebook & FAQ & Hub-and-Spoke Links -->
-<section class="max-w-4xl mx-auto px-4 py-8 space-y-8">
-<!-- Hub & Spoke Magazine Guide Banner -->
-
-<!-- FAQ Accordion -->
-<div class="space-y-4">
-<div class="border-b border-slate-200 dark:border-slate-800 pb-3">
-<h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-<span>💡</span> 자주 묻는 질문
-        </h2>
-</div>
-<div class="space-y-4">
-<div class="border border-slate-200 dark:border-slate-700 rounded-xl p-5 bg-white dark:bg-slate-800 shadow-sm space-y-2">
-<h3 class="font-bold text-base text-slate-900 dark:text-white flex items-center gap-2">
-<span class="text-indigo-600 dark:text-indigo-400 font-extrabold">Q.</span> 2026년 월세 세액공제 소득 기준과 한도는 얼마인가요?
-          </h3>
-<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-6">
-            총급여 기준이 기존 7,000만 원에서 8,000만 원(종합소득 7,000만 원) 이하로 대폭 완화되었으며, 연간 공제 대상 월세 한도도 연 750만 원에서 연 1,000만 원(최대 170만 원 세금 환급)으로 인상되었습니다.
-          </p>
-</div>
-<div class="border border-slate-200 dark:border-slate-700 rounded-xl p-5 bg-white dark:bg-slate-800 shadow-sm space-y-2">
-<h3 class="font-bold text-base text-slate-900 dark:text-white flex items-center gap-2">
-<span class="text-indigo-600 dark:text-indigo-400 font-extrabold">Q.</span> 집주인 동의를 꼭 받아야 하나요?
-          </h3>
-<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-6">
-            아닙니다. 세법상 임대인의 동의나 서명은 일절 필요 없습니다. 임대차계약서, 주민등록등본, 계좌이체 영수증만 회사 또는 홈택스에 제출하면 됩니다.
-          </p>
-</div>
-<div class="border border-slate-200 dark:border-slate-700 rounded-xl p-5 bg-white dark:bg-slate-800 shadow-sm space-y-2">
-<h3 class="font-bold text-base text-slate-900 dark:text-white flex items-center gap-2">
-<span class="text-indigo-600 dark:text-indigo-400 font-extrabold">Q.</span> 이사한 후에 지난 월세도 돌려받을 수 있나요?
-          </h3>
-<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-6">
-            네, 국세기본법 제45조의2에 따라 지난 5년 이내에 지급한 월세에 대해 홈택스 '경정청구'를 통해 한꺼번에 소급 환급받을 수 있습니다.
-          </p>
-</div>
-</div>
-</div>
-<!-- Official Legal Disclaimer -->
-<div class="bg-slate-100 dark:bg-slate-800/60 rounded-xl p-5 border border-slate-200 dark:border-slate-700 text-xs text-slate-500 dark:text-slate-400 space-y-1.5 leading-relaxed">
-<div class="font-bold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-<span>⚖️</span> <span>법적 고지 및 면책 조항 (Legal Disclaimer)</span>
-</div>
-<p>
-        본 웹 애플리케이션의 모든 결과는 입력한 값으로 계산한 참고용 추정치입니다. 실제 개별 세무 정산, 대출 승인, 정부 지원금 수령 등은 개인의 구체적 조건에 따라 차이가 발생할 수 있습니다. 본 사이트는 도구의 계산 결과를 근거로 한 금융·법률적 결정에 대해 법적 책임을 지지 않습니다.
-      </p>
-</div>
-</section>
-
-  <!-- Additional E-E-A-T In-depth Educational Guide & Action Checklist -->
-  
-
-
-
-
-  <!-- Bottom Large Ad Banner -->
-  <div class="manual-ad-box text-center my-6">
-    <ins class="adsbygoogle"
-         style="display:block"
-         data-ad-client="ca-pub-2228289204702106"
-         data-ad-slot="3416334507"
-         data-ad-format="auto"
-         data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </div>
-
-
-
-<!-- KIRO:TOPIC-LINKS START -->
-<section style="max-width:760px;margin:24px auto;padding:0 16px"><h2 style="font-size:1.1rem;font-weight:800;margin:0 0 8px">📌 자세한 안내</h2><a href="/monthly-rent-credit-requirements.html" style="display:block;padding:10px 12px;margin:6px 0;border:1px solid #e2e8f0;border-radius:10px;background:#fff;color:#1e293b;font-weight:600;text-decoration:none">월세 세액공제 조건: 누가, 얼마나 받나 →</a><a href="/rent-cash-receipt-vs-credit.html" style="display:block;padding:10px 12px;margin:6px 0;border:1px solid #e2e8f0;border-radius:10px;background:#fff;color:#1e293b;font-weight:600;text-decoration:none">월세 현금영수증 소득공제와 세액공제 비교 →</a></section>
-<!-- KIRO:TOPIC-LINKS END -->
-<footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-8 text-center text-xs text-slate-500 dark:text-slate-400 mt-12">
-<div class="max-w-4xl mx-auto px-4 space-y-3">
-<div class="flex justify-center gap-4 text-xs font-medium">
-<a class="hover:underline" href="./index.html">메인 도구</a>
-<span>•</span>
-
-<span>•</span>
-<a class="hover:underline" href="./privacy.html">개인정보처리방침</a>
-<span>•</span>
-<a class="hover:underline" href="./terms.html">이용약관</a>
-</div>
-<p>© 2026 enjoy-onepage.com. All rights reserved.</p>
-</div>
-</footer>
-
-  <script>
-    function cleanNum(val) {
-      if (!val) return 0;
-      return parseInt(String(val).replace(/,/g, ''), 10) || 0;
-    }
-    function formatNum(num) {
-      return Math.round(num).toLocaleString('ko-KR');
-    }
-    function formatInputComma(e) {
-      const raw = e.target.value.replace(/,/g, '');
-      if (!raw || isNaN(raw)) return;
-      e.target.value = parseInt(raw, 10).toLocaleString('ko-KR');
-    }
-
-    document.getElementById('total-salary').addEventListener('input', formatInputComma);
-    document.getElementById('monthly-rent').addEventListener('input', formatInputComma);
-    document.getElementById('estimated-tax').addEventListener('input', formatInputComma);
-
-    function runCalculation() {
-      const salary = cleanNum(document.getElementById('total-salary')?.value);
-      const rentMonthly = cleanNum(document.getElementById('monthly-rent')?.value);
-      const months = parseInt(document.getElementById('rent-months')?.value, 10) || 12;
-      const decTax = cleanNum(document.getElementById('estimated-tax')?.value);
-
-      const isHouseValid = document.getElementById('check-house').checked;
-      const isMoveIn = document.getElementById('check-movein').checked;
-
-      const annualRent = rentMonthly * months;
-      const recognizedRent = Math.min(annualRent, 10000000); // 한도 1,000만 원
-
-      // Tax credit rate
-      let creditRate = 0;
-      if (isHouseValid && isMoveIn) {
-        if (salary <= 55000000) creditRate = 0.17;
-        else if (salary <= 80000000) creditRate = 0.15;
-      }
-
-      const nominalCredit = recognizedRent * creditRate;
-      const realCredit = Math.min(nominalCredit, decTax);
-      const wastedCredit = Math.max(0, nominalCredit - decTax);
-
-      // Income deduction route: 30% of rent * marginal tax rate
-      // Marginal rate approx: <14M: 6%, <50M: 15%, <88M: 24%
-      let marginalRate = 0.15;
-      if (salary > 88000000) marginalRate = 0.24;
-      else if (salary < 30000000) marginalRate = 0.06;
-
-      const deductAmount = annualRent * 0.30;
-      const incomeDeductSave = deductAmount * marginalRate * 1.1; // with local tax
-
-      const isCreditBetter = realCredit >= incomeDeductSave;
-      const bestRefund = isCreditBetter ? realCredit : incomeDeductSave;
-      const diff = Math.abs(realCredit - incomeDeductSave);
-
-      // DOM Updates
-      document.getElementById('annual-rent-text').textContent = `${formatNum(annualRent)}원`;
-      document.getElementById('nominal-tax-credit').textContent = `${formatNum(nominalCredit)}원`;
-      document.getElementById('wasted-credit-text').textContent = wastedCredit > 0 ? `-${formatNum(wastedCredit)}원 소멸` : '소멸 없음 (전액 환급)';
-      document.getElementById('real-tax-credit').textContent = `${formatNum(realCredit)}원`;
-
-      document.getElementById('income-deduct-amount').textContent = `${formatNum(deductAmount)}원`;
-      document.getElementById('real-income-deduct').textContent = `${formatNum(incomeDeductSave)}원`;
-
-      document.getElementById('recommend-title').textContent = isCreditBetter ? '세액공제(경로 A) 선택이 유리' : '소득공제(경로 B) 전환이 유리';
-      document.getElementById('best-refund-display').textContent = `${formatNum(bestRefund)}원`;
-      document.getElementById('benefit-diff-text').textContent = isCreditBetter 
-        ? `현금영수증 소득공제 대비 ${formatNum(diff)}원 추가 환급`
-        : `세액공제 대비 소득공제가 ${formatNum(diff)}원 더 유리`;
-
-      try {
-        localStorage.setItem('rent_calc_last', JSON.stringify({ salary, bestRefund }));
-      } catch (e) {}
-    }
-
-    document.getElementById('calc-btn').addEventListener('click', runCalculation);
-    document.getElementById('reset-btn').addEventListener('click', function() {
-      { const _el = document.getElementById('total-salary'); if (_el) _el.value = '52,000,000'; }
-      { const _el = document.getElementById('monthly-rent'); if (_el) _el.value = '800,000'; }
-      { const _el = document.getElementById('rent-months'); if (_el) _el.value = '12'; }
-      { const _el = document.getElementById('estimated-tax'); if (_el) _el.value = '1,100,000'; }
-      runCalculation();
-    });
-
-    function showToast(msg) {
-      const toast = document.getElementById('toast');
-      toast.textContent = msg;
-      toast.style.opacity = '1';
-      setTimeout(() => { toast.style.opacity = '0'; }, 2200);
-    }
-
-    document.getElementById('copy-btn').addEventListener('click', function() {
-      const title = document.getElementById('recommend-title').textContent;
-      const best = document.getElementById('best-refund-display').textContent;
-      const c = document.getElementById('real-tax-credit').textContent;
-      const d = document.getElementById('real-income-deduct').textContent;
-      const url = window.location.href;
-
-      const summary = `[2026 월세 세액공제 vs 소득공제 분석]\n- 판정 결과: ${title}\n- 최종 실수령 환급액: ${best}\n- 세액공제 시: ${c}\n- 소득공제 시: ${d}\n👉 바로가기: ${url}`;
-
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(summary).then(() => showToast('결과가 클립보드에 복사되었습니다.')).catch(() => fallbackCopy(summary));
-      } else {
-        fallbackCopy(summary);
-      }
-    });
-
-    function fallbackCopy(text) {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      try {
-        document.execCommand('copy');
-        showToast('결과가 클립보드에 복사되었습니다.');
-      } catch (err) { alert('복사 실패'); }
-      document.body.removeChild(ta);
-    }
-
-    window.addEventListener('DOMContentLoaded', runCalculation);
-  </script>
-</body>
-</html>
+</script></body></html>
